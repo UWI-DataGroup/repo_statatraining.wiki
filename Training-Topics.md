@@ -1,4 +1,5 @@
 In the Table below is the current listing of Stata training topics. You can access the instructions for each week from the Table, or from the sidebar.
+  
 |Topic|Week|Topic Category|Description|Access instructions Here|  
 |--------------------------------------|----|-------------------|----------------------------------------------------------------------------|----------------------------------------------------------------------------------------|
 | Collapse and Reshape | 1 | 2-Data Management | Prepare a dataset for analysis using the collapse and reshape commands | [Week 1 instructions](https://github.com/UWI-DataGroup/repo_statatraining/wiki/week-1) |
