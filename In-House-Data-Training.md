@@ -1,4 +1,4 @@
-### In-House Stata Training. Instructions.
+### Instructions.
 This is our location for the GA-CDRC Data Group Stata training.  
 You will find all datasets in the dataset repository `data_statatraining`  
   
