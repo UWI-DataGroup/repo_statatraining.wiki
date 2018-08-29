@@ -2,7 +2,7 @@ In the Table below is the current listing of Stata training topics. You can acce
   
 |Subject|Week|Subject category|Description|
 |--------------------------------------|----|-------------------|----------------------------------------------------------------------------|
-| Collapse and Reshape                 | 1  | 2-Data Management | Prepare a dataset for analysis using the collapse and reshape commands     |
+| Collapse and Reshape                 | 1  | 2-Data Management | Prepare a dataset for analysis using the collapse and reshape commands     |[Week 1 instructions](https://github.com/UWI-DataGroup/repo_statatraining/wiki/week-1)|
 | Merge and Append                     | 2  | 2-Data Management | Prepare a dataset for analys using the merge and append command            |
 | _n, _N, and Subscripting             | 3  | 2-Data Management | Use variable subscripting to focus on individual rows                      |
 | local macros, forvalues, foreach     | 4  | 2-Data Management | Automation using Loops                                                     |
