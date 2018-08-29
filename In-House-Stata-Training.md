@@ -1,4 +1,4 @@
-### In-House Stata Training. Algorithm repository.
+### In-House Stata Training. Instructions.
 This is our location for the GA-CDRC Data Group Stata training.  
 You will find all datasets in the dataset repository `data_statatraining`  
   
@@ -8,8 +8,9 @@ The training has no specific end-date - we will keep on rolling for as long as w
 
 Training for the DataGroup started in the first week of September, with weeks numbered from 1 to 16, representing the last 16 weeks of the year. We then start again in January with week 1.
 
-| Collapse and Reshape                 | 1  | 2-Data Management | Prepare a dataset for analysis using the collapse and reshape commands     |
+|Subject|Week|Subject category|Description|
 |--------------------------------------|----|-------------------|----------------------------------------------------------------------------|
+| Collapse and Reshape                 | 1  | 2-Data Management | Prepare a dataset for analysis using the collapse and reshape commands     |
 | Merge and Append                     | 2  | 2-Data Management | Prepare a dataset for analys using the merge and append command            |
 | _n, _N, and Subscripting             | 3  | 2-Data Management | Use variable subscripting to focus on individual rows                      |
 | local macros, forvalues, foreach     | 4  | 2-Data Management | Automation using Loops                                                     |
