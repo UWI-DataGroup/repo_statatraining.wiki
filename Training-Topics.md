@@ -1,6 +1,6 @@
 In the Table below is the current listing of Stata training topics. You can access the instructions for each week from the Table, or from the sidebar.
 
-**Hello**
+`Hello`
   
 |Topic|Week|Topic Category|Description|Access instructions Here|  
 |--------------------------------------|----|-------------------|----------------------------------------------------------------------------|----------------------------------------------------------------------------------------|
