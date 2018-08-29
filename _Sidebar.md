@@ -1,2 +1,4 @@
-Week 1  
-Week 2
+- Home
+- The training topics
+    - Week 1  
+    - Week 2
