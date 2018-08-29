@@ -1,5 +1,5 @@
-
-
+In the Table below is the current listing of Stata training topics. You can access the instructions for each week from the Table, or from the sidebar.
+  
 |Subject|Week|Subject category|Description|
 |--------------------------------------|----|-------------------|----------------------------------------------------------------------------|
 | Collapse and Reshape                 | 1  | 2-Data Management | Prepare a dataset for analysis using the collapse and reshape commands     |
