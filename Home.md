@@ -8,6 +8,8 @@ The topics for each week are available at the DataGroup intranet site under `in-
 
 The training has no specific end-date - we will keep on rolling for as long as we can think of interesting problems to solve. Training for the DataGroup started in the first week of September, with weeks numbered from 1 to 16, representing the last 16 weeks of the year. We then start again in January with week 1.
 
+You can look at the specific training topics [here]
+
 |Subject|Week|Subject category|Description|
 |--------------------------------------|----|-------------------|----------------------------------------------------------------------------|
 | Collapse and Reshape                 | 1  | 2-Data Management | Prepare a dataset for analysis using the collapse and reshape commands     |
