@@ -1,4 +1,4 @@
 - [Home](https://github.com/UWI-DataGroup/repo_statatraining/wiki/In-House-Data-Training)
 - The training topics
-    - [Week 1]  
-    - [Week 2]
+    - [Week 1](https://github.com/UWI-DataGroup/repo_statatraining/wiki/week-1)  
+    - [Week 2](https://github.com/UWI-DataGroup/repo_statatraining/wiki/week-2)
