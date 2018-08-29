@@ -1,4 +1,4 @@
-- Home
+- [Home](http://google.com)
 - The training topics
     - Week 1  
     - Week 2
