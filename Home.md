@@ -6,6 +6,6 @@ You will find all datasets in the dataset repository `data_statatraining`
   
 The topics for each week are available at the DataGroup intranet site under [`in-house Stata training`](https://theuwi.sharepoint.com/sites/DataGroup/Lists/Inhouse%20Stata%20training/AllItems.aspx).  They are also listed in the Table below.
 
-The training has no specific end-date - we will keep on rolling for as long as we can think of interesting problems to solve. Training for the DataGroup started in the first week of September, with weeks numbered from 1 to 16, representing the last 16 weeks of the year. We then start again in January with week 1.
+The training has no specific end-date - we will keep on rolling for as long as we can think of interesting problems to solve. Training weeks are numbered from 1 upwards.
 
-You can look at the specific training topics [here](https://github.com/UWI-DataGroup/repo_statatraining/wiki/Training-Topics).
+You can review the specific training topics [in this wiki](https://github.com/UWI-DataGroup/repo_statatraining/wiki/Training-Topics).
