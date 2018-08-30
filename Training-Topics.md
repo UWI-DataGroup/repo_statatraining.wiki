@@ -20,11 +20,11 @@ In the Table below is the current listing of Stata training topics. You can acce
 | Shading in graphcis | 14 | 3-Graphics | Coding shaded regions with opacity. | Week 14 instructions |
 | Bootstrapping 1 | 15 | 1-Analysis | Bootstrapping a confidence interval | Week 15 instructions |
 | Marginal effects | 16 | 1-Analysis | interpreting adjusted coefficients | Week 16 instructions |
-| Multiple testing in epidemiology 1 | 1 | 1-Analysis | Adjusting for multiple testing | Week 1 instructions |
-| Multiple testing in epidemiology 2 | 2 | 1-Analysis | A graphical display of multiple testing | Week 2 instructions |
-| Functions in Stata 1 | 3 | 2-Data Management | Functions for working with strings | Week 3 instructions |
-| Functions in Stata 2 | 4 | 2-Data Management | Regular expressions in Stata | Week 4 instructions |
-| Functions in Stata 3 | 5 | 2-Data Management | Other useful functions in Stata | Week 5 instructions |
-| Constructing a survival dataset | 6 | 2-Data Management | Re-arranging data in preparation for any survival (time-to-event) analysis | Week 6 instructions |
-| Constructing a longitudinal dataset | 7 | 2-Data Management | Re-arranging data in preparation for any longitudinal analysis | Week 7 instructions |
-| Adding metadata to Stata datasets | 8 | 2-Data Management | Adding MetaData to your Stata datasets | Week 8 instructions |
+| Multiple testing in epidemiology 1 | 17 | 1-Analysis | Adjusting for multiple testing | Week 17 instructions |
+| Multiple testing in epidemiology 2 | 18 | 1-Analysis | A graphical display of multiple testing | Week 18 instructions |
+| Functions in Stata 1 | 19 | 2-Data Management | Functions for working with strings | Week 19 instructions |
+| Functions in Stata 2 | 20 | 2-Data Management | Regular expressions in Stata | Week 20 instructions |
+| Functions in Stata 3 | 21 | 2-Data Management | Other useful functions in Stata | Week 21 instructions |
+| Constructing a survival dataset | 22 | 2-Data Management | Re-arranging data in preparation for any survival (time-to-event) analysis | Week 22 instructions |
+| Constructing a longitudinal dataset | 23 | 2-Data Management | Re-arranging data in preparation for any longitudinal analysis | Week 23 instructions |
+| Adding metadata to Stata datasets | 24 | 2-Data Management | Adding MetaData to your Stata datasets | Week 24 instructions |
