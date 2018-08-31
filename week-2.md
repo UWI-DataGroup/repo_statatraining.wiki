@@ -8,7 +8,6 @@ For this problem, you will use several datasets, collectively known as *DATASET 
 - dataset03_haem.dta
 - dataset03_clin.dta
 Each dataset is described in full in the tables below. 
-  
 ##### INSTRUCTIONS
 1. Using *DATASET 1* (`dataset01_meteorology.dta`), do the following:<br/>
   - Produce a summary tabulate and summary graph of rainfall totals between 2000 and 2013,
