@@ -6,9 +6,9 @@ For this problem, you will use several datasets, collectively known as *DATASET 
   
 |DATASET|Dataset description|
 |:---|:---|
-|`dataset03_static1.dta`|Participant characteristics (1st batch of SS participants and their AA controls)|
-|`dataset03_static2.dta`|Participant characteristics (2nd batch of SS participants and their AA controls)|
-|`dataset03_static3.dta`|Participant characteristics (3rd batch of SS participants and their AA controls)|
+|`dataset03_static1.dta`|Participant characteristics<br>(1st batch of SS participants and their AA controls)|
+|`dataset03_static2.dta`|Participant characteristics<br>(2nd batch of SS participants and their AA controls)|
+|`dataset03_static3.dta`|Participant characteristics<br>(3rd batch of SS participants and their AA controls)|
 |`dataset03_haem.dta`|Haematological indices for all participants|
 |`dataset03_clin.dta`|Clinical event data for all participants|
 
@@ -16,20 +16,23 @@ For this problem, you will use several datasets, collectively known as *DATASET 
 The variables in each dataset are described in the tables at the end of these instructions. 
   
 ##### INSTRUCTIONS
-1. Using participants defined in the `dataset03_static` datasets provide the following statistics:
-- Average total haemoglobin (`hb`), fetal haemoglobin (`hbf`), and nucleated blood count (`nbc`), separately for SS participants and AA controls,
+Using participants defined in the `dataset03_static` datasets provide the following statistics:
+1. **Comparing SS participants with AA controls**
+- Report average total haemoglobin (`hb`), fetal haemoglobin (`hbf`), and nucleated blood count (`nbc`), separately for SS participants and AA controls,
 - For each of the three haematological indices, formally test the difference between genotypes.
-
-
+2. **Among SS participants only**  
+Sickle cell disease is characterised by periods without symptoms (known as the steady state), interspersed with acute and chronic complications. It is important for clinical care that participants with sickle cell disease know the value of their haematological indices during the steady state. This knowledge allows physicians to assess the haematological severity of disease complications.
+- Report the average nucleated blood count (`nbc`) at steady state (clinical code `y1`), 
+- Report the average nucleated blood count (`nbc`) during the acute chest syndrome (clinical code `r5`), 
+- Compare `nbc` at steady state with `nbc` during the acute chest syndrome. 
 
 ___  
-**DATASET 1**  
-Filename:`dataset01_meteorology.dta`  
-Barbados daily meteorology data in long format (2000 - 2013)  
-We have daily environmental conditions for Barbados (from Grantley Adams International Airport)  
+**DATASET 3. Static Information**  
+Filenames:`dataset03_static1.dta``dataset03_static2.dta``dataset03_static3.dta`  
+Basic demographic information for participants of the Jamaican Cohort Study with homozygous sickle cell (SS) disease, along with AA controls (2 AA controls for each SS case.
   
 **The variables are**  
-
+  
 |Variable description|Variable name|
 |---|---|
 |Average Temperature |`measure = 1`|
