@@ -1,14 +1,15 @@
-### WEEK 2 (APPEND and MERGE)
+#### WEEK 2 (APPEND and MERGE)
 You will find all datasets in the dataset repository `data_statatraining`  
-
-##### INSTRUCTIONS
+  
 For this problem, you will use several datasets, collectively known as *DATASET 3*. The datasets are:
 - dataset03_static1.dta
 - dataset03_static2.dta
 - dataset03_static3.dta
-
-
-
+- dataset03_haem.dta
+- dataset03_clin.dta
+Each dataset is described in full in the tables below. 
+  
+##### INSTRUCTIONS
 1. Using *DATASET 1* (`dataset01_meteorology.dta`), do the following:<br/>
   - Produce a summary tabulate and summary graph of rainfall totals between 2000 and 2013,
       summarizing the time into quarter-years (2000q1, 2000q2, and so on)
