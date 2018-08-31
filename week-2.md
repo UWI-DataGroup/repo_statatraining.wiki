@@ -29,22 +29,49 @@ Sickle cell disease is characterised by periods without symptoms (known as the s
 ___  
 **DATASET 3. Static Information**  
 Filenames:`dataset03_static1.dta` `dataset03_static2.dta` `dataset03_static3.dta`  
-Basic demographic information for participants of the Jamaican Cohort Study with homozygous sickle cell (SS) disease, along with AA controls (two AA controls for each SS case).
+Basic demographic information for participants of the Jamaican Cohort Study with homozygous sickle cell (SS) disease, along with AA controls (two AA controls for each SS case). Single row of data per participant.
   
 **The variables are**  
   
 |Variable description|Variable name|
 |---|---|
 |Participant unique identifier|`pid`|
-|Cohort group identifier|`cid`|
+|Cohort group identifier. Links each SS case with two AA controls|`cid`|
 |Participant gender|`sex`|
-|Participant genotype|`geno`|
-|Current participant status|`status`|
-|Alpha thalassaemia status|`athal`|
-|Month of measurement (1-12)|`mon`|
-|Day of month of measurement (1 to max 31)|`dom`|
-|Value of meteorological measurement|`value`|
-|Date of meteorological measurement|`dov`|  
+|Participant genotype (SS or AA)|`geno`|
+|Current participant status (Alive, Emigrated, Dead)|`status`|
+|Alpha-thalassaemia status (11, 21, 22)|`athal`|
 ___
 
-**DATASET 2**  
+**DATASET 3. Haematological Information**  
+Filenames:`dataset03_haem.dta`    
+Haematological measurements for participants of the Jamaican Cohort Study with homozygous sickle cell (SS) disease, along with AA controls (two AA controls for each SS case). Multiple measurements per participant over time.
+  
+**The variables are**  
+  
+|Variable description|Variable name|
+|---|---|
+|Participant unique identifier|`pid`|
+|Cohort group identifier. Links each SS case with two AA controls|`cid`|
+|Date of haematological measurement|`dov`|
+|Age at haematological measurement (in years)|`agey`|
+|Total haemoglobin (g/dL)|hb|
+|Fetal haemoglobin (%)|hbf|
+|Nucleated blood count (x109)|nbc|
+___
+  
+**DATASET 3. Clinical Information**  
+Filenames:`dataset03_clin.dta`    
+Among SS participants, clinic visits for check up when in steady state (clinical code `y1`) or during a severe complication known as the acute chest syndrome (clinical code `r5`). 
+  
+**The variables are**  
+  
+|Variable description|Variable name|
+|---|---|
+|Participant unique identifier|`pid`|
+|Cohort group identifier. Links each SS case with two AA controls|`cid`|
+|Date of clinic visit|`dov`|
+|Age at clinic visit (in years)|`agey`|
+|Type of visit (Routine `r`, or Sick `s`)|tov|
+|Clinical event (`y1` or `r5`)|c|
+
