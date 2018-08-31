@@ -28,19 +28,19 @@ Sickle cell disease is characterised by periods without symptoms (known as the s
 
 ___  
 **DATASET 3. Static Information**  
-Filenames:`dataset03_static1.dta``dataset03_static2.dta``dataset03_static3.dta`  
-Basic demographic information for participants of the Jamaican Cohort Study with homozygous sickle cell (SS) disease, along with AA controls (2 AA controls for each SS case.
+Filenames:`dataset03_static1.dta` `dataset03_static2.dta` `dataset03_static3.dta`  
+Basic demographic information for participants of the Jamaican Cohort Study with homozygous sickle cell (SS) disease, along with AA controls (two AA controls for each SS case).
   
 **The variables are**  
   
 |Variable description|Variable name|
 |---|---|
-|Average Temperature |`measure = 1`|
-|Maximum temperature |`measure = 2`|
-|Minimum temperature |`measure = 3`|
-|Relative humidity   |`measure = 4`|
-|Rainfall            |`measure = 5`|
-|Year of measurement (2000 - 2013)|`yom`|
+|Participant unique identifier|`pid`|
+|Cohort group identifier|`cid`|
+|Participant gender|`sex`|
+|Participant genotype|`geno`|
+|Current participant status|`status`|
+|Alpha thalassaemia status|`athal`|
 |Month of measurement (1-12)|`mon`|
 |Day of month of measurement (1 to max 31)|`dom`|
 |Value of meteorological measurement|`value`|
