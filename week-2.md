@@ -3,11 +3,15 @@ You will find all datasets in the dataset repository `data_statatraining`.
 The datasets described various data collected as part of a sickle cell cohort. Patients with sickle cell disease (SS disease), and normal controls (AA controls) were identified at birth from the main maternity hospital in Kingston, Jamaica, between 1973 and 1981. Participants have been followed continuously thereafter, with participants in 2018 now aged between 37 and 45 years of age. This Jamaican Cohort Study is the longest running sickle cell disease cohort in the world.  
   
 For this problem, you will use several datasets, collectively known as *DATASET 3*. The datasets are:
-- `dataset03_static1.dta`. Participant characteristics (1st batch of SS participants and their AA controls)
-- `dataset03_static2.dta`. Participant characteristics (2nd batch of SS participants and their AA controls)
-- `dataset03_static3.dta`. Participant characteristics (3rd batch of SS participants and their AA controls)
-- `dataset03_haem.dta`. Haematological indices for all participants
-- `dataset03_clin.dta`. Clinical event data for all participants  
+  
+|DATASET|Dataset description|
+|:---|:---|
+|`dataset03_static1.dta`|Participant characteristics (1st batch of SS participants and their AA controls)|
+|`dataset03_static2.dta`|Participant characteristics (2nd batch of SS participants and their AA controls)|
+|`dataset03_static3.dta`|Participant characteristics (3rd batch of SS participants and their AA controls)|
+|`dataset03_haem.dta`|Haematological indices for all participants|
+|`dataset03_clin.dta`|Clinical event data for all participants|
+
   
 The variables in each dataset are described in the tables at the end of these instructions. 
   
