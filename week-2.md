@@ -55,9 +55,9 @@ Haematological measurements for participants of the Jamaican Cohort Study with h
 |Cohort group identifier. Links each SS case with two AA controls|`cid`|
 |Date of haematological measurement|`dov`|
 |Age at haematological measurement (in years)|`agey`|
-|Total haemoglobin (g/dL)|hb|
-|Fetal haemoglobin (%)|hbf|
-|Nucleated blood count (x109)|nbc|
+|Total haemoglobin (g/dL)|`hb`|
+|Fetal haemoglobin (%)|`hbf`|
+|Nucleated blood count (x109)|`nbc`|
 ___
   
 **DATASET 3. Clinical Information**  
@@ -72,6 +72,6 @@ Among SS participants, clinic visits for check up when in steady state (clinical
 |Cohort group identifier. Links each SS case with two AA controls|`cid`|
 |Date of clinic visit|`dov`|
 |Age at clinic visit (in years)|`agey`|
-|Type of visit (Routine `r`, or Sick `s`)|tov|
-|Clinical event (`y1` or `r5`)|c|
+|Type of visit (Routine `r`, or Sick `s`)|`tov`|
+|Clinical event (`y1` or `r5`)|`c`|
 
