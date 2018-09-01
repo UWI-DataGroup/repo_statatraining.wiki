@@ -16,7 +16,14 @@ For this problem, you will use several datasets, collectively known as *DATASET 
 The variables in each dataset are described in the tables at the end of these instructions. 
   
 ##### INSTRUCTIONS
-Using participants defined in the `dataset03_static` datasets provide the following statistics:
+1. **Data Preparation**
+- Join all the datasets into a single JCS dataset
+- Describe what records were dropped whilst joining datasets, and why
+- Record the number of participants, and the number of observations,
+- Record the average number of haematological measurements per participants
+- Record the average number of clinical visits per person
+
+Using participants defined in the `dataset03_static` datasets provide the following statistics
 1. **Comparing SS participants with AA controls**
 - Report average total haemoglobin (`hb`), fetal haemoglobin (`hbf`), and nucleated blood count (`nbc`), separately for SS participants and AA controls,
 - For each of the three haematological indices, formally test the difference between genotypes.
