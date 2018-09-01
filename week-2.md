@@ -23,13 +23,6 @@ The variables in each dataset are described in the tables at the end of these in
 - Record the average number of haematological measurements per participants
 - Record the average number of clinical visits per person
 
-
-<details>
-  <summary>Click to expand</summary>
-  whatever
-</details>
-
-
 Using participants defined in the `dataset03_static` datasets provide the following statistics
 1. **Comparing SS participants with AA controls**
 - Report average total haemoglobin (`hb`), fetal haemoglobin (`hbf`), and nucleated blood count (`nbc`), separately for SS participants and AA controls,
@@ -89,3 +82,10 @@ Among SS participants, clinic visits for check up when in steady state (clinical
 |Type of visit (Routine `r`, or Sick `s`)|`tov`|
 |Clinical event (`y1` or `r5`)|`c`|
 
+
+
+
+<details>
+  <summary>> HINT</summary>
+  whatever
+</details>
