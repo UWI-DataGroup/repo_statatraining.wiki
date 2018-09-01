@@ -82,8 +82,11 @@ Among SS participants, clinic visits for check up when in steady state (clinical
 |Type of visit (Routine `r`, or Sick `s`)|`tov`|
 |Clinical event (`y1` or `r5`)|`c`|
 
+> Code block
+> second line
+> third line
 
-
+<details><summary> **HINT** </summary><blockquote>
 
 <details>
   <summary> >HINT </summary>
