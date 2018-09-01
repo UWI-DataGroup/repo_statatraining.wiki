@@ -86,6 +86,6 @@ Among SS participants, clinic visits for check up when in steady state (clinical
 
 
 <details>
-  <summary>> HINT</summary>
+  <summary> >HINT </summary>
   whatever
 </details>
