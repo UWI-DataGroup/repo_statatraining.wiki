@@ -1,6 +1,9 @@
 #### WEEK 2 (APPEND and MERGE)
-You will find all datasets in the dataset repository `data_statatraining`.
+You will find all datasets in the dataset repository `data_statatraining`. For ***coding hints***, scroll to the end of these Instructions.
+    
 The datasets include data collected from the Jamaican sickle cell cohort (JCS). Patients with sickle cell disease (SS disease), and normal controls (AA controls) were identified at birth from the main maternity hospital in Kingston, Jamaica, between 1973 and 1981. Participants have been followed continuously, with participants in 2018 now aged between 37 and 45 years of age. The JCS is the longest running sickle cell disease cohort in the world.  
+  
+Sickle cell disease is characterised by periods without symptoms (known as the steady state), interspersed with acute and chronic complications. It is important for clinical care that participants with sickle cell disease know the value of their haematological indices during the steady state. This knowledge allows physicians to assess the haematological severity of disease complications.
   
 For this problem, you will use several datasets, collectively known as *DATASET 3*. The datasets are:
   
@@ -11,7 +14,6 @@ For this problem, you will use several datasets, collectively known as *DATASET 
 |`dataset03_static3.dta`|Participant characteristics<br>(3rd batch of SS participants and their AA controls)|
 |`dataset03_haem.dta`|Haematological indices for all participants|
 |`dataset03_clin.dta`|Clinical event data for all participants|
-
   
 The variables in each dataset are described in the tables at the end of these instructions. 
   
@@ -24,11 +26,7 @@ The variables in each dataset are described in the tables at the end of these in
 - Record the average number of clinical visits per person
 
 Using participants defined in the `dataset03_static` datasets provide the following statistics
-1. **Comparing SS participants with AA controls**
-- Report average total haemoglobin (`hb`), fetal haemoglobin (`hbf`), and nucleated blood count (`nbc`), separately for SS participants and AA controls,
-- For each of the three haematological indices, formally test the difference between genotypes.
 2. **Among SS participants only**  
-Sickle cell disease is characterised by periods without symptoms (known as the steady state), interspersed with acute and chronic complications. It is important for clinical care that participants with sickle cell disease know the value of their haematological indices during the steady state. This knowledge allows physicians to assess the haematological severity of disease complications.
 - Report the average nucleated blood count (`nbc`) at steady state (clinical code `y1`), 
 - Report the average nucleated blood count (`nbc`) during the acute chest syndrome (clinical code `r5`), 
 - Compare `nbc` at steady state with `nbc` during the acute chest syndrome. 
@@ -82,13 +80,26 @@ Among SS participants, clinic visits for check up when in steady state (clinical
 |Type of visit (Routine `r`, or Sick `s`)|`tov`|
 |Clinical event (`y1` or `r5`)|`c`|
 
-> Code block
-> second line
-> third line
+___
+<details><summary> 
 
-<details><summary> **HINT** </summary><blockquote>
+**Coding Hints** </summary><blockquote>
 
-<details>
-  <summary> >HINT </summary>
-  whatever
-</details>
+<details><summary> 
+
+The `merge` command</summary><blockquote>
+
+Each time you run the `merge` command in Stata, a new variable, called `_merge` is created. This new variable is key to understanding the success of your merge. When dealing with multiple merges, consider saving each `_merge` to a new variable. 
+  
+Merge can be used to combine cross-sectional data (1-to-1) or longitudinal data (1-to-many). Be careful to specify the `merge` command correctly to cope with any longitudinal data structures.  
+</blockquote></details>
+
+<details><summary> 
+
+Summarising longitudinal data</summary><blockquote>
+
+You could use the `summarize` command. But there is an easier way. Look up `xt` for details. 
+</blockquote></details>
+</blockquote></details>
+
+  
