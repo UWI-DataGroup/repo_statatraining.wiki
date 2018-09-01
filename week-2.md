@@ -25,7 +25,6 @@ The variables in each dataset are described in the tables at the end of these in
 - Record the average number of haematological measurements per participants
 - Record the average number of clinical visits per person
 
-Using participants defined in the `dataset03_static` datasets provide the following statistics
 2. **Among SS participants only**  
 - Report the average nucleated blood count (`nbc`) at steady state (clinical code `y1`), 
 - Report the average nucleated blood count (`nbc`) during the acute chest syndrome (clinical code `r5`), 
