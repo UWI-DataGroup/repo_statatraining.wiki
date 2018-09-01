@@ -1,4 +1,4 @@
-#### WEEK 4 (LOCAL MACROS, FORVALUES, FOREACH)
+#### WEEK 4 (Local Macros, ForValues, ForEach)
 You will find all datasets in the dataset repository `data_statatraining`  
 
 ##### INSTRUCTIONS
