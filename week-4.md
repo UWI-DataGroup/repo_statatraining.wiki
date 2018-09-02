@@ -5,6 +5,8 @@ The dataset used in this session is extracted from a population-based survey of 
   
 In this session we are using a behaviour scale that asked 46 questions relating to general behaviour, which can be grouped into two broad scales: 31 questions on "behavioural strengths" (`eb1-eb31`) and 15 questions on "aggressive behaviour" (`ec1-ec15`). 
   
+We want to perform a few operations using `forvalue` and `foreach` loops.
+    
 The dataset is called `dataset04_ipv.dta`, and the variables included are described in the Table below.
 
 ___
@@ -72,34 +74,36 @@ ___
 ##### INSTRUCTIONS
 
 1. Using *DATASET 4* (`dataset04_ipv.dta`), do the following:<br/>
-  - Rename each variable from e1, e2, e3, etc to behaviour01, behaviour02, behaviour03, etc
-  - 
+  - Rename variables eb1, eb2, eb3, etc to strength01, strength02, strength03, etc
+  - Rename variables ec1, ec2, ec3, etc to aggress01, aggress02, aggress03, etc
+  - Label the three categories for all behavioural variables:
+    - 0 = not true at all
+    - 1 = somewhat true
+    - 2 = very true 
 
-2. Using *DATASET 4* (`dataset02_asthma.dta`), do the following:<br/>
-  - XX
+2. Using *DATASET 4* (`dataset04_ipv.dta`), do the following:<br/>
+  - Using a `foreach` loop, tabulate `coi`, `sex`, and `agey`
+  - Using a `foreach` loop, provide a twoway tabulation of age and sex for each country
+  - Using `forvalue` loops Save SIX new datasets, for each country-sex grouping
+    - Include a suitable dataset label for each saved dataset 
 
 ___
 <details><summary> 
 
 **Coding Hints** </summary><blockquote>
 
-<details><summary> 
 
-The `collapse` command</summary><blockquote>
+**Using `forvalues` and `foreach`**  
+`foreach` and `forvalues` rely heavily on local macros. A local macro in Stata might look something like this:
 
-The `collapse` command summarises your quantitative variables. It creates a new reduced-size dataset, so remember to contain your `collapse` code in a `preserve-restore` block if you want to return to the original dataset.
+>`local` var education coi sex age
 
-During each `collapse`, you can summarize data in many ways. Different types of data need different summaries and they can generally be accommodated in a single `collapse` command. Check out `help collapse` for details.  
-</blockquote></details>
+This allows the variable `var` to take on different listed values, 1 at a time. For example, the code below allows us to tabulate each of the FOUR variables above, using the local macro `var`.
 
-<details><summary> 
-
-Working with dates</summary><blockquote>
-
-We'll deal with dates in a later workshop. In this first session you are asked - using **dataset 1** - to create summaries by week, by month, and by quarter. But in this dataset you only have exact date. Check out the functions week(), ym() and quarter() to help create new time variables. Look at the new time variables. Think about how to format these variables to create meaningful date labels...
-</blockquote></details>
-
-
+>`local` var education coi sex age  
+>`tab1` continuous  
+>`codebook` continuous  
+>`summarize` continuous 
 
 </blockquote></details>
 
