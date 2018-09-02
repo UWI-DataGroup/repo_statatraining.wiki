@@ -98,12 +98,14 @@ ___
 
 >`local` var education coi sex age
 
-This allows the variable `var` to take on different listed values, 1 at a time. For example, the code below allows us to tabulate each of the FOUR variables above, using the local macro `var`.
+This allows the variable `var` to take on each of the listed values, 1 at a time. For example, the code below allows us to tabulate each of the FOUR variables above, using the local macro `var`.
 
 >`local` var education coi sex age  
 >`tab1` continuous  
 >`codebook` continuous  
 >`summarize` continuous 
-
+  
+We'll use local macros every time we construct a `forvalues` or `foreach` loop.
+  
 </blockquote></details>
 
