@@ -105,13 +105,22 @@ ___
 ___
 <details><summary> 
 
-**CODING HINTS** </summary><blockquote>
+**Coding Hints** </summary><blockquote>
 
-<summary> 
-**CODING HINTS** </summary><blockquote>
+<details><summary> 
+
+**#delimit**</summary><blockquote>
+
+The #delimit command resets the character that marks the end of a command. It can be used only in do-files or ado-files. You can use `#delimit` to change your end-of-line character to a semi-colon, or a colon, or some other character. To change the end-of-line character to a semi-colon you would type:
   
-Text Here
+> #delimit ;
   
-</blockquote>  
+Then to change back to the "return-key" (or carriage-return as it used to be called), you would type:
+
+> #delimit cr
   
+This can be useful for writing long commands that need to run over several lines in your editor.
+  
+</blockquote></details>
+
 </blockquote></details>
