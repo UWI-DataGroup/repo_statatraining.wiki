@@ -33,8 +33,23 @@ ___
 ##### INSTRUCTIONS
 
 1. Using *DATASET 5* (`dataset05_healthdisparity.dta`), re-create the following graphs. Each graph plots values for the Standardized Theil index (STI) `measure = 3`:<br/>
+    
+    (A) Line graph of STI by year for the Caribbean sub-region
+  
+    <details><summary> 
+  
+    **Figure 1** </summary><blockquote>
 
-  (A) Line graph of STI by year for the Caribbean sub-region
+    ![Figure 1](https://github.com/UWI-DataGroup/repo_statatraining/blob/master/week05_figure1.svg)
+  
+    </blockquote></details>
+
+
+
+
+
+
+
 
 
   - Rename variables ec1, ec2, ec3, etc to aggress01, aggress02, aggress03, etc
@@ -53,7 +68,6 @@ ___
 <details><summary> 
 
 **Coding Hints** </summary><blockquote>
-
 
 **Using `forvalues` and `foreach`**  
 `foreach` and `forvalues` rely heavily on local macros. A local macro in Stata might look something like this:
