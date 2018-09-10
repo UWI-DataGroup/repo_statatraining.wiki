@@ -32,10 +32,9 @@ ___
   
 ##### INSTRUCTIONS
 
-1. Using *DATASET 5* (`dataset05_healthdisparity.dta`), re-create the following graphs. Each graph plots values for the Standardized Theil index (STI) `measure = 3`:<br/>
+1. Using *DATASET 5* (`dataset05_healthdisparity.dta`), re-create the following graphs. Each graph plots values for the Standardized Theil index (STI) on the y-axis `measure = 3`against time period on the x-axis `year`.<br/>
     
-    (A) Line graph of STI by year for the Caribbean sub-region
-  
+    (A) Figure 1. Create a line graph of STI by year for the Caribbean sub-region
     <details><summary> 
   
     **Figure 1** </summary><blockquote>
@@ -43,7 +42,15 @@ ___
     ![Figure 1](https://github.com/UWI-DataGroup/repo_statatraining/blob/master/week05_figure1.svg)
   
     </blockquote></details>
+  
+    (B) Figure 2. Add a line for Central America to the same graphic.
+    <details><summary> 
+  
+    **Figure 2** </summary><blockquote>
 
+    ![Figure 2](https://github.com/UWI-DataGroup/repo_statatraining/blob/master/week05_figure2.svg)
+  
+    </blockquote></details>
 
 
 
