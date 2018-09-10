@@ -34,60 +34,84 @@ ___
 
 1. Using *DATASET 5* (`dataset05_healthdisparity.dta`), re-create the following graphs. Each graph plots values for the Standardized Theil index (STI) on the y-axis `measure = 3`against time period on the x-axis `year`.<br/>
     
-    (A) Figure 1. Create a line graph of STI by year for the Caribbean sub-region
-    <details><summary> 
+    - **Create Figure 1**. Create a line graph of STI by year for the Caribbean sub-region
+        <details><summary> 
+      
+        *Figure 1 should look like this* </summary><blockquote>
+
+        ![Figure 1](https://github.com/UWI-DataGroup/repo_statatraining/blob/master/week05_figure1.svg)
   
-    **Figure 1** </summary><blockquote>
-
-    ![Figure 1](https://github.com/UWI-DataGroup/repo_statatraining/blob/master/week05_figure1.svg)
+        </blockquote></details>
   
-    </blockquote></details>
+    - **Create Figure 2**. Add a line for Central America to the same graphic.
+        <details><summary> 
   
-    (B) Figure 2. Add a line for Central America to the same graphic.
-    <details><summary> 
+        *Figure 2 should look like this* </summary><blockquote>
+
+        ![Figure 2](https://github.com/UWI-DataGroup/repo_statatraining/blob/master/week05_figure2.svg)
+
+        </blockquote></details>
+
+    - **Create Figure 3**. Now add a line for South America. Add commenting in your graph, and (for added readability) allow your graphics code for Figure 3 to run over several lines of text.
+
+        <details><summary> 
   
-    **Figure 2** </summary><blockquote>
+        *Figure 3 should look like this* </summary><blockquote>
 
-    ![Figure 2](https://github.com/UWI-DataGroup/repo_statatraining/blob/master/week05_figure2.svg)
+        ![Figure 3](https://github.com/UWI-DataGroup/repo_statatraining/blob/master/week05_figure3.svg)
+
+        </blockquote></details>
+
+    - **Create Figure 4**. Now format the X and Y axes.
+
+        <details><summary> 
   
-    </blockquote></details>
+        *Figure 4 should look like this* </summary><blockquote>
 
+        ![Figure 4](https://github.com/UWI-DataGroup/repo_statatraining/blob/master/week05_figure4.svg)
 
+        </blockquote></details>
 
+    - **Create Figure 5**. Now format the legend.
 
+        <details><summary> 
+  
+        *Figure 5 should look like this* </summary><blockquote>
 
+        ![Figure 5](https://github.com/UWI-DataGroup/repo_statatraining/blob/master/week05_figure5.svg)
 
+        </blockquote></details>
 
+    - **Create Figure 6**. Now format the graph-region `graphregion()` and the plot-region `plotregion()` .
 
-  - Rename variables ec1, ec2, ec3, etc to aggress01, aggress02, aggress03, etc
-  - Label the three categories for all behavioural variables:
-    - 0 = not true at all
-    - 1 = somewhat true
-    - 2 = very true 
+        <details><summary> 
+  
+        *Figure 6 should look like this* </summary><blockquote>
 
-2. Using *DATASET 4* (`dataset04_ipv.dta`), do the following:<br/>
-  - Using a `foreach` loop, tabulate `coi`, `sex`, and `agey`
-  - Using a `foreach` loop, provide a twoway tabulation of age and sex for each country
-  - Using `forvalue` loops Save SIX new datasets, for each country-sex grouping
-    - Include a suitable dataset label for each saved dataset 
+        ![Figure 6](https://github.com/UWI-DataGroup/repo_statatraining/blob/master/week05_figure6.svg)
+
+        </blockquote></details>
+
+    - **Create Figure 7**. Now format the graph lines. Finish the formatting by tweaking the size of the label and axes text.
+
+        <details><summary> 
+  
+        *Figure 7 should look like this* </summary><blockquote>
+
+        ![Figure 7](https://github.com/UWI-DataGroup/repo_statatraining/blob/master/week05_figure7.svg)
+
+        </blockquote></details>
 
 ___
 <details><summary> 
 
-**Coding Hints** </summary><blockquote>
+**CODING HINTS** </summary><blockquote>
 
-**Using `forvalues` and `foreach`**  
-`foreach` and `forvalues` rely heavily on local macros. A local macro in Stata might look something like this:
-
->`local` var education coi sex age
-
-This allows the variable `var` to take on each of the listed values, 1 at a time. For example, the code below allows us to tabulate each of the FOUR variables above, using the local macro `var`.
-
->`local` var education coi sex age  
->`tab1` continuous  
->`codebook` continuous  
->`summarize` continuous 
+<summary> 
+**CODING HINTS** </summary><blockquote>
   
-We'll use local macros every time we construct a `forvalues` or `foreach` loop.
+Text Here
+  
+</blockquote>  
   
 </blockquote></details>
