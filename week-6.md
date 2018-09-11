@@ -1,30 +1,54 @@
-#### WEEK 6 (Publication quality graphics 1)
+#### WEEK 6 (Posting data to an external file)
 #### Core elements and layers for building graphics
-You will find all datasets in the dataset repository `data_statatraining`  
+
   
-The dataset used in this session is drawn from analyses performed as part of work on inequalities in health outcomes between countries in Latin America and the Caribbean. We are going to create a graphic produced for the 2016 publication titled *"Trends in Longevity in the Americas: Disparities in Life Expectancy in Women and Men, 1965-2010"* [available for download at PlosOne](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0129778).
-  
-We are going to build the graphic in 7-steps, introducing progressively more formatting at each step. 
-  
-The dataset is called `dataset05_healthdisparity.dta`, and the variables included are described in the Table below.
+The dataset used in this session is drawn from The Health of the Elderly Study (also known as the SABE study), a cross-sectional survey of health and wellbeing among people born in 1939 or earlier (and so 60 years or older in 1999) from seven urban centres in Latin America and the Caribbean: Buenos Aires, Argentina; Bridgetown, Barbados; Havana, Cuba; Mexico City, Mexico; Montevideo, Uruguay; Santiago, Chile and Sao Paulo, Brazil. SABE has generated a large body of publications, [including articles from Barbados.](https://bmcpublichealth.biomedcentral.com/articles/10.1186/1471-2458-8-127).
+    
+Our dataset this week is called `dataset06_sabehealth.dta`, and the variables included are described in the Table below.
 
 ___
 <details><summary> 
 
-**Dataset 5. Health Disparities - several disparity measures**</summary><blockquote>
+**Dataset 6. SABE survey of the elderly - self-reported health**</summary><blockquote>
 
-| Variable | Description |
-|----------|--------------------------------------------------------|
-| measure | Disparity measure |
-|  | 1 = mean log deviation |
-|  | 2 = theil index |
-|  | 3 = standardized theil index |
-| type | Geographical sub-region |
-|  | 15 = Caribbean |
-|  | 16 = Central America |
-|  | 17 = South America |
-| year | 5-year time period (from 1965-69 to 2005-09) |
-| _le | Disparity value associated with country-level Life Expectancy |
+| Variable | Description | Variable Codes|
+|----------|--------------------------------------------------------|-----|
+| ID | Unique participant identifier |  |
+| CITY | Participating City | 1=Argentina </br> 2=Brazil |
+| SEX | Participant sex 1=women 2=men |  |
+| C01 | HOW IS YOUR HEALTH? |  |
+| C02 | HOW IS YOUR HEALTH, COMPARED TO YEAR AGO? |  |
+| C03 | HOW IS YOUR HEALTH, COMPARED TO OTHERS YOUR AGE? |  |
+| C04 | EVER BEEN TOLD YOU HAVE HIGH BLOOD PRESSURE? |  |
+| C05 | EVER BEEN TOLD YOU HAVE DIABETES OR HIGH BLOOD SUGAR? |  |
+| C06 | HAVE YOU EVER BEEN TOLD YOU HAVE CANCER OR A MALIGNANT TUMOR? |  |
+| C07 | HAVE YOU EVER BEEN TOLD YOU HAVE LUNG DISEASE? |  |
+| C08 | HAVE YOU EVER BEEN TOLD YOU HAD HEART ATTACK? |  |
+| C09 | HAVE YOU EVER BEEN TOLD YOU HAD A STROKE? |  |
+| C10 | HAVE YOU EVER BEEN TOLD YOU HAVE ARTHRITIS? |  |
+| C11 | HAVE YOU FALLEN IN LAST 12 MONTHS? |  |
+| C13A | HAVE YOU HAD: CHEST PAIN? |  |
+| C13B | HAVE YOU HAD: PERSISTENT SWELLING? |  |
+| C13C | HAVE YOU HAD: SHORTNESS OF BREATH WHILE AWAKE? |  |
+| C13D | HAVE YOU HAD: PERSISTENT DIZZINESS? |  |
+| C13E | HAVE YOU HAD: BACK PAIN OR PROBLEMS? |  |
+| C13F | HAVE YOU HAD: PERSISTENT HEADACHES? |  |
+| C13G | HAVE YOU HAD: SEVERE FATIGUE OR TIREDNESS? |  |
+| C13H | HAVE YOU HAD: PERSISTENT WHEEZING COUGH OR BRING UP PHLEGM? |  |
+| C13I | HAVE YOU HAD: PROBLEMS WITH YOUR THE JOINTS? |  |
+| C13J | HAVE YOU HAD: PERSISTENT NAUSEA AND VOMITING? |  |
+| C13K | HAVE YOU HAD: PERSISTENT THIRST, EXCESSIVE SWEATING? |  |
+| C15 | DO YOU USE A HEARING AID? |  |
+| C16 | ARE YOU MISSING ANY TEETH? |  |
+| C22A | COMPLETE MEALS A DAY? |  |
+| C22B | EAT MILK AND CHEESE? |  |
+| C22C | EAT EGGS, PEAS, BEANS? |  |
+| C22D | EAT MEAT, FISH, OR POULTRY? |  |
+| C22E | EAT FRUIT OR VEGETABLES? |  |
+| C22F | EATING LESS DUE TO DIGESTIVE PROBLEMS? |  |
+| C22G | HOW MANY GLASSES OF LIQUID DO YOU DRINK A DAY? |  |
+| C22H | HAVE YOU LOST WEIGHT,WITHOUT DIETING? |  |
+| C22I | ARE YOU WELL NOURISHED? |  |
     
 </blockquote></details>
   
