@@ -1,5 +1,4 @@
 #### WEEK 6 (Posting data to an external file)
-#### Core elements and layers for building graphics
 
   
 The dataset used in this session is drawn from The Health of the Elderly Study (also known as the SABE study), a cross-sectional survey of health and wellbeing among people born in 1939 or earlier (and so 60 years or older in 1999) from seven urban centres in Latin America and the Caribbean: Buenos Aires, Argentina; Bridgetown, Barbados; Havana, Cuba; Mexico City, Mexico; Montevideo, Uruguay; Santiago, Chile and Sao Paulo, Brazil. SABE has generated a large body of publications, [including articles from Barbados.](https://bmcpublichealth.biomedcentral.com/articles/10.1186/1471-2458-8-127).
@@ -58,9 +57,14 @@ ___
 
 1. Using *DATASET 6* (`dataset06_sabehealth.dta`),     
   
-    - **Two-way tabulations of health and gender.** Using the variable `SEX`, for each categorical variable that reports an aspect of health or nutrition, perform a 2-way tabulation and chi-squared test (`sex` by `health measure`) in Stata.
+    - **Two-way tabulations of health and gender.** Using the variable `SEX`, for each categorical variable that reports an aspect of health or nutrition, perform a 2-way tabulation and chi-squared test (`sex` by `health measure`) in Stata. You should end up with 33 two-way tables and chi-squared tests.
   
-    - **Export chi-squared value and p-value.** Using Stata's `postfile` command, export THREE variables to a new dataset: question, chi-squared value, p-value. The resulting dataset should look something like this:
+    - **Export a dataset of chi-squared results (`Dataset A`).** Using Stata's `postfile` command, export THREE variables to a new dataset: 
+        - question name used in the tabulation, 
+        - the resulting chi-squared value, 
+        - and the resulting p-value.  
+  
+        These variables should be extracted from the chi-squared tests you have just performed. The resulting dataset should look something like this:
 
         <details><summary> 
       
@@ -70,6 +74,22 @@ ___
   
         </blockquote></details>
   
+    - **Export a second dataset of chi-squared results.** Again using Stata's `postfile` command, now perform chi-squared tests of SEX by each health/nutrition variable **for each country*. Export FOUR variables to a new dataset: 
+        - country, 
+        - question, 
+        - chi-squared value, 
+        - p-value.  
+  
+         The resulting dataset should look something like this:
+
+        <details><summary> 
+      
+        *Exported Dataset B should look like this* </summary><blockquote>
+
+        ![Dataset A](https://github.com/UWI-DataGroup/repo_statatraining/blob/master/week06_datasetB.jpg)
+  
+        </blockquote></details>
+
 
 ___
 <details><summary> 
