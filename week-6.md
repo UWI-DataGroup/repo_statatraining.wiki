@@ -66,7 +66,7 @@ ___
       
         *Exported Dataset A should look like this* </summary><blockquote>
 
-        ![Dataset A](https://github.com/UWI-DataGroup/repo_statatraining/blob/master/week06_datasetA.svg)
+        ![Dataset A](https://github.com/UWI-DataGroup/repo_statatraining/blob/master/week06_datasetA.jpg)
   
         </blockquote></details>
   
