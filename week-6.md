@@ -62,7 +62,13 @@ ___
   
     - **Export chi-squared value and p-value.** Using Stata's `postfile` command, export THREE variables to a new dataset: question, chi-squared value, p-value. The resulting dataset should look something like this:
 
+        <details><summary> 
+      
+        *Exported Dataset A should look like this* </summary><blockquote>
 
+        ![Dataset A](https://github.com/UWI-DataGroup/repo_statatraining/blob/master/week06_datasetA.svg)
+  
+        </blockquote></details>
   
 
 ___
