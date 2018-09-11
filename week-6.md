@@ -14,41 +14,41 @@ ___
 | Variable | Description | Variable Codes|
 |----------|--------------------------------------------------------|-----|
 | ID | Unique participant identifier |  |
-| CITY | Participating City | 1=Argentina </br> 2=Brazil |
-| SEX | Participant sex 1=women 2=men |  |
-| C01 | HOW IS YOUR HEALTH? |  |
-| C02 | HOW IS YOUR HEALTH, COMPARED TO YEAR AGO? |  |
-| C03 | HOW IS YOUR HEALTH, COMPARED TO OTHERS YOUR AGE? |  |
-| C04 | EVER BEEN TOLD YOU HAVE HIGH BLOOD PRESSURE? |  |
-| C05 | EVER BEEN TOLD YOU HAVE DIABETES OR HIGH BLOOD SUGAR? |  |
-| C06 | HAVE YOU EVER BEEN TOLD YOU HAVE CANCER OR A MALIGNANT TUMOR? |  |
-| C07 | HAVE YOU EVER BEEN TOLD YOU HAVE LUNG DISEASE? |  |
-| C08 | HAVE YOU EVER BEEN TOLD YOU HAD HEART ATTACK? |  |
-| C09 | HAVE YOU EVER BEEN TOLD YOU HAD A STROKE? |  |
-| C10 | HAVE YOU EVER BEEN TOLD YOU HAVE ARTHRITIS? |  |
-| C11 | HAVE YOU FALLEN IN LAST 12 MONTHS? |  |
-| C13A | HAVE YOU HAD: CHEST PAIN? |  |
-| C13B | HAVE YOU HAD: PERSISTENT SWELLING? |  |
-| C13C | HAVE YOU HAD: SHORTNESS OF BREATH WHILE AWAKE? |  |
-| C13D | HAVE YOU HAD: PERSISTENT DIZZINESS? |  |
-| C13E | HAVE YOU HAD: BACK PAIN OR PROBLEMS? |  |
-| C13F | HAVE YOU HAD: PERSISTENT HEADACHES? |  |
-| C13G | HAVE YOU HAD: SEVERE FATIGUE OR TIREDNESS? |  |
-| C13H | HAVE YOU HAD: PERSISTENT WHEEZING COUGH OR BRING UP PHLEGM? |  |
-| C13I | HAVE YOU HAD: PROBLEMS WITH YOUR THE JOINTS? |  |
-| C13J | HAVE YOU HAD: PERSISTENT NAUSEA AND VOMITING? |  |
-| C13K | HAVE YOU HAD: PERSISTENT THIRST, EXCESSIVE SWEATING? |  |
-| C15 | DO YOU USE A HEARING AID? |  |
-| C16 | ARE YOU MISSING ANY TEETH? |  |
-| C22A | COMPLETE MEALS A DAY? |  |
-| C22B | EAT MILK AND CHEESE? |  |
-| C22C | EAT EGGS, PEAS, BEANS? |  |
-| C22D | EAT MEAT, FISH, OR POULTRY? |  |
-| C22E | EAT FRUIT OR VEGETABLES? |  |
-| C22F | EATING LESS DUE TO DIGESTIVE PROBLEMS? |  |
-| C22G | HOW MANY GLASSES OF LIQUID DO YOU DRINK A DAY? |  |
-| C22H | HAVE YOU LOST WEIGHT,WITHOUT DIETING? |  |
-| C22I | ARE YOU WELL NOURISHED? |  |
+| CITY | Participating City | 1=Argentina<br>2=Barbados<br>3=Brazil<br>4=Chile<br>5=Cuba<br>6=Mexico<br>7=Uruguay|
+| SEX | Participant sex |1=Women <br> 2=Men   |
+| C01 | HOW IS YOUR HEALTH? |1=Excellent<br>2=Very Good<br>3=Good<br>4=Fair<br>5=Bad  |
+| C02 | HOW IS YOUR HEALTH, COMPARED TO YEAR AGO? | 1=Better<br>2=Same<br>3=Worse |
+| C03 | HOW IS YOUR HEALTH, COMPARED TO OTHERS YOUR AGE? |1=Better<br>2=Same<br>3=Worse   |
+| C04 | EVER BEEN TOLD YOU HAVE HIGH BLOOD PRESSURE? |1=Yes<br>2=No  |
+| C05 | EVER BEEN TOLD YOU HAVE DIABETES OR HIGH BLOOD SUGAR? | 1=Yes<br>2=No |
+| C06 | HAVE YOU EVER BEEN TOLD YOU HAVE CANCER OR A MALIGNANT TUMOR? |1=Yes<br>2=No  |
+| C07 | HAVE YOU EVER BEEN TOLD YOU HAVE LUNG DISEASE? |1=Yes<br>2=No  |
+| C08 | HAVE YOU EVER BEEN TOLD YOU HAD HEART ATTACK? |1=Yes<br>2=No  |
+| C09 | HAVE YOU EVER BEEN TOLD YOU HAD A STROKE? |1=Yes<br>2=No  |
+| C10 | HAVE YOU EVER BEEN TOLD YOU HAVE ARTHRITIS? |1=Yes<br>2=No  |
+| C11 | HAVE YOU FALLEN IN LAST 12 MONTHS? |1=Yes<br>2=No  |
+| C13A | HAVE YOU HAD: CHEST PAIN? |1=Yes<br>2=No  |
+| C13B | HAVE YOU HAD: PERSISTENT SWELLING? |1=Yes<br>2=No  |
+| C13C | HAVE YOU HAD: SHORTNESS OF BREATH WHILE AWAKE? |1=Yes<br>2=No  |
+| C13D | HAVE YOU HAD: PERSISTENT DIZZINESS? |1=Yes<br>2=No  |
+| C13E | HAVE YOU HAD: BACK PAIN OR PROBLEMS? |1=Yes<br>2=No  |
+| C13F | HAVE YOU HAD: PERSISTENT HEADACHES? |1=Yes<br>2=No  |
+| C13G | HAVE YOU HAD: SEVERE FATIGUE OR TIREDNESS? |1=Yes<br>2=No  |
+| C13H | HAVE YOU HAD: PERSISTENT WHEEZING COUGH OR BRING UP PHLEGM? |1=Yes<br>2=No  |
+| C13I | HAVE YOU HAD: PROBLEMS WITH YOUR THE JOINTS? |1=Yes<br>2=No  |
+| C13J | HAVE YOU HAD: PERSISTENT NAUSEA AND VOMITING? |1=Yes<br>2=No  |
+| C13K | HAVE YOU HAD: PERSISTENT THIRST, EXCESSIVE SWEATING? |1=Yes<br>2=No  |
+| C15 | DO YOU USE A HEARING AID? |1=Yes<br>2=No  |
+| C16 | ARE YOU MISSING ANY TEETH? |1=Yes a few<br>2=Yes some<br>3=Yes the majority<br>4=No  |
+| C22A | COMPLETE MEALS A DAY? |1=One meal<br> 2=Two meals<br>3=three or more meals  |
+| C22B | EAT MILK AND CHEESE? |1=Yes<br>2=No  |
+| C22C | EAT EGGS, PEAS, BEANS? |1=Yes<br>2=No  |
+| C22D | EAT MEAT, FISH, OR POULTRY? |1=Yes<br>2=No  |
+| C22E | EAT FRUIT OR VEGETABLES? |1=Yes<br>2=No  |
+| C22F | EATING LESS DUE TO DIGESTIVE PROBLEMS? |1=Yes<br>2=No  |
+| C22G | HOW MANY GLASSES OF LIQUID DO YOU DRINK A DAY? |1=Less than 3 glasses<br>2=from 3 to 5 glasses<br>3=More than 5 glasses  |
+| C22H | HAVE YOU LOST WEIGHT,WITHOUT DIETING? |1=Between 1 and 3kgs<br>2=More than 3kgs<br>3=No  |
+| C22I | ARE YOU WELL NOURISHED? |1=Yes<br>2=No  |
     
 </blockquote></details>
   
@@ -56,75 +56,14 @@ ___
   
 ##### INSTRUCTIONS
 
-1. Using *DATASET 5* (`dataset05_healthdisparity.dta`), re-create the following graphs. Each graph plots values for the Standardized Theil index (STI) on the y-axis `measure = 3`against time period on the x-axis `year`.<br/>
-    
-    - **Create Figure 1**. Create a line graph of STI by year for the Caribbean sub-region
-        <details><summary> 
-      
-        *Figure 1 should look like this* </summary><blockquote>
-
-        ![Figure 1](https://github.com/UWI-DataGroup/repo_statatraining/blob/master/week05_figure1.svg)
+1. Using *DATASET 6* (`dataset06_sabehealth.dta`),     
   
-        </blockquote></details>
+    - **Two-way tabulations of health and gender.** Using the variable `SEX`, for each categorical variable that reports an aspect of health or nutrition, perform a 2-way tabulation and chi-squared test (`sex` by `health measure`) in Stata.
   
-    - **Create Figure 2**. Add a line for Central America to the same graphic.
-        <details><summary> 
+    - **Export chi-squared value and p-value.** Using Stata's `postfile` command, export THREE variables to a new dataset: question, chi-squared value, p-value. The resulting dataset should look something like this:
+
+
   
-        *Figure 2 should look like this* </summary><blockquote>
-
-        ![Figure 2](https://github.com/UWI-DataGroup/repo_statatraining/blob/master/week05_figure2.svg)
-
-        </blockquote></details>
-
-    - **Create Figure 3**. Now add a line for South America. Add commenting in your graph, and (for added readability) allow your graphics code for Figure 3 to run over several lines of text.
-
-        <details><summary> 
-  
-        *Figure 3 should look like this* </summary><blockquote>
-
-        ![Figure 3](https://github.com/UWI-DataGroup/repo_statatraining/blob/master/week05_figure3.svg)
-
-        </blockquote></details>
-
-    - **Create Figure 4**. Now format the X and Y axes.
-
-        <details><summary> 
-  
-        *Figure 4 should look like this* </summary><blockquote>
-
-        ![Figure 4](https://github.com/UWI-DataGroup/repo_statatraining/blob/master/week05_figure4.svg)
-
-        </blockquote></details>
-
-    - **Create Figure 5**. Now format the legend.
-
-        <details><summary> 
-  
-        *Figure 5 should look like this* </summary><blockquote>
-
-        ![Figure 5](https://github.com/UWI-DataGroup/repo_statatraining/blob/master/week05_figure5.svg)
-
-        </blockquote></details>
-
-    - **Create Figure 6**. Now format the graph-region `graphregion()` and the plot-region `plotregion()` .
-
-        <details><summary> 
-  
-        *Figure 6 should look like this* </summary><blockquote>
-
-        ![Figure 6](https://github.com/UWI-DataGroup/repo_statatraining/blob/master/week05_figure6.svg)
-
-        </blockquote></details>
-
-    - **Create Figure 7**. Now format the graph lines. Finish the formatting by tweaking the size of the label and axes text.
-
-        <details><summary> 
-  
-        *Figure 7 should look like this* </summary><blockquote>
-
-        ![Figure 7](https://github.com/UWI-DataGroup/repo_statatraining/blob/master/week05_figure7.svg)
-
-        </blockquote></details>
 
 ___
 <details><summary> 
