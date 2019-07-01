@@ -10,15 +10,12 @@ In the Table below is the current listing of Stata training topics. You can acce
 | local macros, forvalues, foreach | 4 | 2-Data Management | Automation using Loops | [Week 4 instructions](https://github.com/UWI-DataGroup/repo_statatraining/wiki/week-4) |
 | Publication quality graphics 1 | 5 | 3-Graphics | Core elements and layers for building graphics | [Week 5 instructions](https://github.com/UWI-DataGroup/repo_statatraining/wiki/week-5) |
 | Posting data to an external file | 6 | 2-Data Management | Posting data from within a DO file | Week 6 instructions |
-
 | Functions in Stata 1 | 19 | 2-Data Management | Functions for working with strings | Week 19 instructions |
 | Functions in Stata 2 | 20 | 2-Data Management | Regular expressions in Stata | Week 20 instructions |
 | Functions in Stata 3 | 21 | 2-Data Management | Other useful functions in Stata | Week 21 instructions |
 | Constructing a survival dataset | 22 | 2-Data Management | Re-arranging data in preparation for any survival (time-to-event) analysis | Week 22 instructions |
 | Constructing a longitudinal dataset | 23 | 2-Data Management | Re-arranging data in preparation for any longitudinal analysis | Week 23 instructions |
 | Adding metadata to Stata datasets | 24 | 2-Data Management | Adding MetaData to your Stata datasets | Week 24 instructions |
-
-
 | Regression. Respecting the origin | 7 | 1-Analysis | Fitting regression models that respect the possible range of outcomes | Week 7 instructions |
 | Creating a consistent graphics style | 8 | 3-Graphics | Creating a consistent graphics style for reports (incl. ColorBrewer) | Week 8 instructions |
 | Bar chart good practice | 9 | 3-Graphics | Creating visually impactful bar charts | Week 9 instructions |
