@@ -9,7 +9,7 @@ In the Table below is the current listing of Stata training topics. You can acce
 | _n, _N, and Subscripting | 3 | 2-Data Management | Use variable subscripting to focus on individual rows | [Week 3 instructions](https://github.com/UWI-DataGroup/repo_statatraining/wiki/week-3) |
 | local macros, forvalues, foreach | 4 | 2-Data Management | Automation using Loops | [Week 4 instructions](https://github.com/UWI-DataGroup/repo_statatraining/wiki/week-4) |
 | Publication quality graphics 1 | 5 | 3-Graphics | Core elements and layers for building graphics | [Week 5 instructions](https://github.com/UWI-DataGroup/repo_statatraining/wiki/week-5) |
-| Posting data to an external file | 6 | 2-Data Management | Posting data from within a DO file | Week 6 instructions |
+| Posting data to an external file | 6 | 2-Data Management | Posting data from within a DO file | [Week 6 instructions](https://github.com/UWI-DataGroup/repo_statatraining/wiki/week-6) |
 | Functions in Stata 1 | 7 | 2-Data Management | Functions for working with strings | Week 7 instructions |
 | Functions in Stata 2 | 8 | 2-Data Management | Regular expressions in Stata | Week 8 instructions |
 | Functions in Stata 3 | 9 | 2-Data Management | Other useful functions in Stata | Week 9 instructions |
